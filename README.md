@@ -67,3 +67,7 @@ Then reload plugins: run `plugins: reload` from the command palette, or ask Amp 
 
 - The rendered image uses clean shapes and system fonts, not Excalidraw's hand-drawn style. Image elements show as a placeholder box.
 - It works only with excalidraw.com rooms, not self-hosted Excalidraw.
+
+## License
+
+[MIT](LICENSE)
